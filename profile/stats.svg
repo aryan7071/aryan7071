@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Aryan kumar&#39;s GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 99, Total PRs: 134, Total PRs Merged: 79, Merged PRs Percentage: 58.96, Total Issues: 30, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 99, Total PRs: 135, Total PRs Merged: 79, Merged PRs Percentage: 58.52, Total Issues: 31, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 172.927028777101;
+        stroke-dashoffset: 171.20020021617427;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >134</text>
+      >135</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >58.96 %</text>
+      >58.52 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >30</text>
+      >31</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
