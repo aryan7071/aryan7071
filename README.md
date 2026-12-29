@@ -30,7 +30,7 @@
 - 🎓 Final-year B.Tech CSE student (graduating Aug 2027)
 - ⚡ Contributing to **[CircuitVerse](https://github.com/CircuitVerse/CircuitVerse)**: Rails backend, CI and security fixes, and the Vue/TypeScript simulator
 - 🔢 Contributing to **[stdlib-js](https://github.com/stdlib-js/stdlib)**: math and stats functions, C implementations, ULP-based numerical tests
-- 🤖 Building developer tools with AI agents (LangGraph, MCP)
+- 🤖 Building developer tools with AI agents
 - 📫 Open to **software engineering internships**. Reach me at **aryan002005@gmail.com**
 
 ---
